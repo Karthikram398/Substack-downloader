@@ -1,6 +1,8 @@
 # Substack Downloader
 
-A tool to **archive** Substack newsletters you are currently subscribed to. This allows you to keep an offline copy of the content you have paid for, forever.
+Keep an offline copy of the Substack newsletters you subscribe to, as Markdown or HTML.
+
+**[Carl Vellotti](https://github.com/carlvellotti/substack-downloader) built this tool.** I use it to feed my own newsletter search. I added `--from-date` and `--to-date`, so I can fetch only the posts I'm missing.
 
 > [!IMPORTANT]
 > **This is NOT a piracy tool.**
@@ -10,16 +12,16 @@ A tool to **archive** Substack newsletters you are currently subscribed to. This
 
 ## Privacy & Security
 
-*   **100% Local**: Your cookies, session data, and downloaded articles are stored **only on your computer**. Nothing is ever sent to any external server.
+*   **Local**: Your cookies, session data and downloaded articles are stored on your computer. Your session is sent only to the newsletter sites you download from.
 *   **Safe**: Your credentials are used strictly to authenticate with Substack for downloading your own content.
 
 ## Features
 
 - **Personal Archive**: Download all posts from a newsletter to your local machine.
 - **Paid Content Support**: Authenticates using your existing subscription to archive subscriber-only posts.
-- **Custom Domain Support**: Includes a login helper to bypass bot protection on custom domains (e.g., `lennysnewsletter.com`).
+- **Custom Domain Support**: Includes a login helper, so you can sign in yourself on newsletters with their own domain (e.g., `lennysnewsletter.com`).
 - **Offline Assets**: Downloads images locally so you can view posts without an internet connection.
-- **Markdown Support**: Converts posts to Markdown (`.md`) with local image links, perfect for Obsidian or Notion.
+- **Markdown Support**: Converts posts to Markdown (`.md`) with local image links.
 - **Podcast Skipping**: Option to skip podcast/audio episodes (`--skip-podcasts`).
 - **HTML Export**: Saves clean, readable HTML files.
 
@@ -27,8 +29,8 @@ A tool to **archive** Substack newsletters you are currently subscribed to. This
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/substack-scraper.git
-    cd substack-scraper
+    git clone https://github.com/Karthikram398/Substack-downloader.git
+    cd Substack-downloader
     ```
 
 2.  **Install dependencies:**
@@ -89,6 +91,11 @@ python scraper.py --url https://newsletter.pragmaticengineer.com --skip-podcasts
 ```bash
 # Download only the 5 most recent posts
 python scraper.py --url https://www.robkhenderson.com --limit 5
+```
+
+**Only posts from a date range:**
+```bash
+python scraper.py --url https://read.substack.com --from-date 2026-01-01 --to-date 2026-03-31
 ```
 
 ## Output
